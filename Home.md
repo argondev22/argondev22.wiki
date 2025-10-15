@@ -114,18 +114,60 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Profile & Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=argondev22&show_icons=true&theme=radical)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=argondev22&layout=compact&theme=radical)
+### GitHub Profile Card
+[![GitHub Profile](https://github-readme-stats.vercel.app/api?username=argondev22&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true)](https://github.com/argondev22)
+
+### Most Used Languages
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=argondev22&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/argondev22)
+
+### GitHub Streak
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=argondev22&theme=tokyonight&hide_border=true)](https://github.com/argondev22)
+
+### GitHub Trophies
+[![Trophy](https://github-profile-trophy.vercel.app/?username=argondev22&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/argondev22)
+
+</div>
+
+### 📈 Detailed Stats
+
+<table>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/github/followers/argondev22?label=Followers&style=social" alt="GitHub Followers" />
+    </td>
+    <td>
+      <img src="https://img.shields.io/github/stars/argondev22?label=Stars&style=social" alt="GitHub Stars" />
+    </td>
+  </tr>
+</table>
+
+### 📌 Pinned Repositories
+
+<!-- ここに主要なリポジトリを手動で追加 -->
+<div align="center">
+
+[![Repo 1](https://github-readme-stats.vercel.app/api/pin/?username=argondev22&repo=repository-name-1&theme=tokyonight&hide_border=true)](https://github.com/argondev22/repository-name-1)
+[![Repo 2](https://github-readme-stats.vercel.app/api/pin/?username=argondev22&repo=repository-name-2&theme=tokyonight&hide_border=true)](https://github.com/argondev22/repository-name-2)
+
+</div>
 
 ---
 
-## 🌟 Recent Activity
+## 🌟 Recent Activity & Contributions
 
 <!-- GitHub Activity Graph -->
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=argondev22&theme=react-dark)
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=argondev22&theme=tokyo-night&hide_border=true&area=true)](https://github.com/argondev22)
+
+### Profile Views Counter
+![Profile Views](https://komarev.com/ghpvc/?username=argondev22&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
 
 ---
 
