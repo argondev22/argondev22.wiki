@@ -4,43 +4,32 @@
 
 ---
 
-## 🙋‍♂️ About Me
+## 💻 My Profile
 
-こんにちは！ITエンジニアとして、最新技術を活用した開発に情熱を注いでいます。
-ユーザー体験を重視した、スケーラブルで保守性の高いアプリケーション開発を得意としています。
+<div align="center">
+
+### 🔗 View My Complete GitHub Profile
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-argondev22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/argondev22)
+
+**詳しいプロフィール、リポジトリ、貢献履歴は[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
 
 ---
 
-## 🛠️ Tech Stack
+## 💼 Experience
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+### Senior Software Engineer | [会社名]
+*2022年4月 - 現在*
+- フルスタック開発でのリーダーシップ
+- マイクロサービスアーキテクチャの設計・実装
+- CI/CDパイプラインの構築と最適化
+- チームメンバーのメンタリング
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### Database
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Software Engineer | [会社名]
+*2019年4月 - 2022年3月*
+- Webアプリケーション開発
+- データベース設計・最適化
+- APIの設計・実装
 
 ---
 
@@ -66,58 +55,19 @@
 
 ---
 
-## 💼 Experience
-
-### Senior Software Engineer | [会社名]
-*2022年4月 - 現在*
-- フルスタック開発でのリーダーシップ
-- マイクロサービスアーキテクチャの設計・実装
-- CI/CDパイプラインの構築と最適化
-- チームメンバーのメンタリング
-
-### Software Engineer | [会社名]
-*2019年4月 - 2022年3月*
-- Webアプリケーション開発
-- データベース設計・最適化
-- APIの設計・実装
-
----
-
-## 🎓 Certifications & Achievements
-
-- ✅ 基本情報技術者
-- ✅ AWS Certified Solutions Architect - Associate
-- ✅ AWS Certified SysOps Administrator - Associate
-
----
-
 ## 📫 Contact
 
-- **GitHub**: [@argondev22](https://github.com/argondev22)
-- **Twitter**: [@argondev22](https://twitter.com/argondev22)
-- **LinkedIn**: [your-profile](https://linkedin.com/in/your-profile)
-- **Email**: your.email@example.com
-- **Blog**: [https://your-blog.com](https://your-blog.com)
+- **X**: [@argondev22](https://x.com/argondev22)
+- **LinkedIn**: [@argondev22](https://linkedin.com/in/argondev22)
+- **Email**: hyoga.js@gmail.com
 
 ---
 
-## 💻 GitHub Profile
+## 🌟 Recent Activity & Contributions
 
 <div align="center">
 
-### 🔗 View My Complete GitHub Profile
-
-[![GitHub Profile](https://img.shields.io/badge/GitHub-argondev22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/argondev22)
-
-**詳しいプロフィール、リポジトリ、貢献履歴は[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
-
----
-
-### 📊 Quick Stats
-
-![GitHub Followers](https://img.shields.io/github/followers/argondev22?label=Followers&style=social)
-![GitHub Stars](https://img.shields.io/github/stars/argondev22?label=Stars&style=social)
-![Profile Views](https://komarev.com/ghpvc/?username=argondev22&color=blue&style=flat-square&label=Profile+Views)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=argondev22&theme=tokyo-night&hide_border=true&area=true)](https://github.com/argondev22)
 
 </div>
 
@@ -126,9 +76,5 @@
 <div align="center">
 
 ### 💡 "Code is like humor. When you have to explain it, it's bad." – Cory House
-
-**⭐ このWikiが参考になったら、スターをお願いします！**
-
-*Last Updated: 2025年10月*
 
 </div>
