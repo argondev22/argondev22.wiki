@@ -8,8 +8,6 @@
 
 <div align="center">
 
-### 🔗 View My Complete GitHub Profile
-
 [![GitHub Profile](https://img.shields.io/badge/GitHub-argondev22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/argondev22)
 
 **詳しいプロフィール、リポジトリ、貢献履歴は[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
@@ -57,14 +55,6 @@
 
 ---
 
-## 📫 Contact
-
-- **X**: [@argondev22](https://x.com/argondev22)
-- **LinkedIn**: [@argondev22](https://linkedin.com/in/argondev22)
-- **Email**: hyoga.js@gmail.com
-
----
-
 ## 🌟 Recent Activity & Contributions
 
 <div align="center">
@@ -75,8 +65,8 @@
 
 ---
 
-<div align="center">
+## 📫 Contact
 
-### 💡 "Code is like humor. When you have to explain it, it's bad." – Cory House
-
-</div>
+- **X**: [@argondev22](https://x.com/argondev22)
+- **LinkedIn**: [@argondev22](https://linkedin.com/in/argondev22)
+- **Email**: hyoga.js@gmail.com
