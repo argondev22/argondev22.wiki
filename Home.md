@@ -29,7 +29,7 @@
 - CI/CDパイプラインの構築と最適化
 
 
-## 🚀 Featured Projects
+## 🚀 Portfolios
 
 ### Project 1: [プロジェクト名]
 - **説明**: スケーラブルなWebアプリケーション
@@ -63,4 +63,4 @@
 
 - **X**: [@argondev22](https://x.com/argondev22)
 - **LinkedIn**: [@argondev22](https://linkedin.com/in/argondev22)
-- **Email**: hyoga.js@gmail.com
+- **Email**: hyoga.js@argondev22.com
