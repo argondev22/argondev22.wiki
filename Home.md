@@ -14,6 +14,8 @@
 
 **詳しいプロフィール、リポジトリ、貢献履歴は[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
 
+</div>
+
 ---
 
 ## 💼 Experience
