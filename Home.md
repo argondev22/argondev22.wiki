@@ -4,7 +4,7 @@
 
 ---
 
-## 💻 My Profile
+## 💻 About Me
 
 <div align="center">
 
@@ -14,24 +14,16 @@
 
 </div>
 
----
 
 ## 💼 Experience
 
-### Senior Software Engineer | [会社名]
+### Senior Software Engineer | [株式会社ドリームキャリア]
 *2022年4月 - 現在*
 - フルスタック開発でのリーダーシップ
 - マイクロサービスアーキテクチャの設計・実装
 - CI/CDパイプラインの構築と最適化
 - チームメンバーのメンタリング
 
-### Software Engineer | [会社名]
-*2019年4月 - 2022年3月*
-- Webアプリケーション開発
-- データベース設計・最適化
-- APIの設計・実装
-
----
 
 ## 🚀 Featured Projects
 
@@ -53,9 +45,8 @@
 - **主な機能**: データ可視化、予測モデル、RESTful API
 - **[GitHub リポジトリ](#)** | **[デモ](#)**
 
----
 
-## 🌟 Recent Activity & Contributions
+## 🌟 Recent Activity
 
 <div align="center">
 
@@ -63,7 +54,6 @@
 
 </div>
 
----
 
 ## 📫 Contact
 
