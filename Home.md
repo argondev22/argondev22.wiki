@@ -1,6 +1,6 @@
-# 👨‍💻 Thank you f Portfolio
+# 👨‍💻 Thank you for visiting!
 
-> IT Engineer | Full Stack Developer | Technology Enthusiast
+> IT Engineer | Platform Engineer | Full Stack Developer
 
 ---
 
