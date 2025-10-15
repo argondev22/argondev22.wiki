@@ -1,6 +1,6 @@
-# 👨‍💻 argondev22's Portfolio
+# 👨‍💻 Thank you f Portfolio
 
-> ITエンジニア | Full Stack Developer | Technology Enthusiast
+> IT Engineer | Full Stack Developer | Technology Enthusiast
 
 ---
 
@@ -83,24 +83,11 @@
 
 ---
 
-## 📚 Knowledge Base
-
-このWikiでは、以下のトピックについて情報を共有しています：
-
-- **[開発Tips](./Development-Tips)** - 日々の開発で役立つTipsとベストプラクティス
-- **[技術記事](./Tech-Articles)** - 技術的な深堀り記事やチュートリアル
-- **[アーキテクチャ設計](./Architecture-Design)** - システム設計のパターンとアプローチ
-- **[学習リソース](./Learning-Resources)** - おすすめの学習教材やリソース集
-- **[トラブルシューティング](./Troubleshooting)** - よくある問題と解決方法
-
----
-
 ## 🎓 Certifications & Achievements
 
-- ✅ AWS Certified Solutions Architect
-- ✅ Kubernetes Certified Developer
-- ✅ 情報処理技術者試験（応用情報技術者）
-- 🏆 社内ハッカソン優勝（2023年）
+- ✅ 基本情報技術者
+- ✅ AWS Certified Solutions Architect - Associate
+- ✅ AWS Certified SysOps Administrator - Associate
 
 ---
 
@@ -114,58 +101,23 @@
 
 ---
 
-## 📊 GitHub Profile & Stats
+## 💻 GitHub Profile
 
 <div align="center">
 
-### GitHub Profile Card
-[![GitHub Profile](https://github-readme-stats.vercel.app/api?username=argondev22&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true)](https://github.com/argondev22)
+### 🔗 View My Complete GitHub Profile
 
-### Most Used Languages
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=argondev22&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/argondev22)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-argondev22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/argondev22)
 
-### GitHub Streak
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=argondev22&theme=tokyonight&hide_border=true)](https://github.com/argondev22)
-
-### GitHub Trophies
-[![Trophy](https://github-profile-trophy.vercel.app/?username=argondev22&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/argondev22)
-
-</div>
-
-### 📈 Detailed Stats
-
-<table>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/github/followers/argondev22?label=Followers&style=social" alt="GitHub Followers" />
-    </td>
-    <td>
-      <img src="https://img.shields.io/github/stars/argondev22?label=Stars&style=social" alt="GitHub Stars" />
-    </td>
-  </tr>
-</table>
-
-### 📌 Pinned Repositories
-
-<!-- ここに主要なリポジトリを手動で追加 -->
-<div align="center">
-
-[![Repo 1](https://github-readme-stats.vercel.app/api/pin/?username=argondev22&repo=repository-name-1&theme=tokyonight&hide_border=true)](https://github.com/argondev22/repository-name-1)
-[![Repo 2](https://github-readme-stats.vercel.app/api/pin/?username=argondev22&repo=repository-name-2&theme=tokyonight&hide_border=true)](https://github.com/argondev22/repository-name-2)
-
-</div>
+**詳しいプロフィール、リポジトリ、貢献履歴は[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
 
 ---
 
-## 🌟 Recent Activity & Contributions
+### 📊 Quick Stats
 
-<!-- GitHub Activity Graph -->
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=argondev22&theme=tokyo-night&hide_border=true&area=true)](https://github.com/argondev22)
-
-### Profile Views Counter
-![Profile Views](https://komarev.com/ghpvc/?username=argondev22&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub Followers](https://img.shields.io/github/followers/argondev22?label=Followers&style=social)
+![GitHub Stars](https://img.shields.io/github/stars/argondev22?label=Stars&style=social)
+![Profile Views](https://komarev.com/ghpvc/?username=argondev22&color=blue&style=flat-square&label=Profile+Views)
 
 </div>
 
