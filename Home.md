@@ -1,62 +1,41 @@
-# 👨‍💻 Thank you for visiting!
+# Thank you for visiting!
 
-> IT Engineer | Platform Engineer | Full Stack Developer
-
----
-
-## 💻 About Me
+## 👨‍💻 Profile
 
 <div align="center">
 
+- Name: 村瀬 彪雅（Hyoga Murase）
+- Age: 23
+- Bio: IT Engineer
+
 [![GitHub Profile](https://img.shields.io/badge/GitHub-argondev22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/argondev22)
 
-**詳しいプロフィール、リポジトリ、貢献履歴は[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
+**詳しいプロフィールは[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
 
 </div>
 
+## Educational Background
+
+### 明治大学 理工学部 応用科学科
+*2020年4月 - 2024年3月*
+
+- 有機化学, 物理化学, 無機化学などを学習
+- 有機化学を研究
+- 卒業時最終 GPA 3.78/4 を獲得
 
 ## 💼 Experience
 
-### Software Engineer | [明治大学]
-*2020年4月 - 2024年3月*
-- 応用科学化
-- 有機化学を専攻
-
-### Software Engineer | [株式会社ドリームキャリア]
-*2024年7月 - 現在*
+### 
+*2024年4月 - 2024年6月*
 - Webアプリケーションの開発
 - マイクロサービスアーキテクチャの設計・実装
 - CI/CDパイプラインの構築と最適化
 
-
-## 🚀 Portfolios
-
-### Project 1: [プロジェクト名]
-- **説明**: スケーラブルなWebアプリケーション
-- **技術スタック**: React, Node.js, PostgreSQL, Docker
-- **主な機能**: リアルタイムデータ処理、ユーザー認証、REST API
-- **[GitHub リポジトリ](#)** | **[デモ](#)**
-
-### Project 2: [プロジェクト名]
-- **説明**: マイクロサービスアーキテクチャを採用したシステム
-- **技術スタック**: Go, Kubernetes, MongoDB, gRPC
-- **主な機能**: 高可用性、自動スケーリング、モニタリング
-- **[GitHub リポジトリ](#)** | **[デモ](#)**
-
-### Project 3: [プロジェクト名]
-- **説明**: 機械学習を活用したデータ分析ツール
-- **技術スタック**: Python, FastAPI, scikit-learn, React
-- **主な機能**: データ可視化、予測モデル、RESTful API
-- **[GitHub リポジトリ](#)** | **[デモ](#)**
-
-
-## 🌟 Recent Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=argondev22&theme=tokyo-night&hide_border=true&area=true)](https://github.com/argondev22)
-
-</div>
+### 
+*2024年7月 - 現在*
+- Webアプリケーションの開発
+- マイクロサービスアーキテクチャの設計・実装
+- CI/CDパイプラインの構築と最適化
 
 
 ## 📫 Contact
