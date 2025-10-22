@@ -80,3 +80,9 @@ Google Cloud上で稼働していた既存サービスをAWSへ移行。
 - PDF生成ロジックの実装とプレビュー機能の開発
 - チームメンバーへのコードレビュー実施
 - 仕様改善提案による開発品質向上とプロジェクト推進への貢献
+
+## 📫 Contact
+
+- **X**: @argondev22
+- **LinkedIn**: @argondev22
+- **Email**: hyoga.js@argondev22.com
