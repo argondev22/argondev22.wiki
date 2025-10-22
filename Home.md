@@ -83,6 +83,6 @@ Google Cloud上で稼働していた既存サービスをAWSへ移行。
 
 ## 📫 Contact
 
-- **X**: @argondev22
-- **LinkedIn**: @argondev22
+- **X**: [@argondev22](https://x.com/argondev22)
+- **LinkedIn**: [@argondev22](https://linkedin.com/in/argondev22)
 - **Email**: hyoga.js@argondev22.com
