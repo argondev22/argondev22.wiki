@@ -1,21 +1,14 @@
 # 👨‍💻 村瀬 彪雅 (Hyoga Murase)
 
 ## 🎯 About Me
+> **IT Engineer | 23歳**
 
-**IT Engineer**として、Webアプリケーション開発とクラウドインフラストラクチャの構築に従事しています。
+**IT Engineer**として、主にWebアプリケーション開発とクラウドインフラストラクチャの構築に従事しています。
 最新技術を活用し、スケーラブルで保守性の高いシステムの構築を心がけています。
 
 <div align="center">
 
-> **IT Engineer | Full Stack Developer | 23歳**
-
 [![GitHub Profile](https://img.shields.io/badge/GitHub-argondev22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/argondev22)
-
-### 📊 GitHub Stats
-
-![GitHub Followers](https://img.shields.io/github/followers/argondev22?label=Followers&style=social)
-![GitHub Stars](https://img.shields.io/github/stars/argondev22?label=Stars&style=social)
-![Profile Views](https://komarev.com/ghpvc/?username=argondev22&color=blue&style=flat-square&label=Profile+Views)
 
 </div>
 
