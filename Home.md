@@ -1,18 +1,12 @@
-# 👨‍💻 村瀬 彪雅 (Hyoga Murase)
-
 ## 🎯 About Me
-> **IT Engineer | 23歳**
+- Name: 村瀬 彪雅 (Hyoga Murase)
+- Bio: IT Engineer
+- Age: 23歳
 
 **IT Engineer**として、主にWebアプリケーション開発とクラウドインフラストラクチャの構築に従事しています。
 最新技術を活用し、スケーラブルで保守性の高いシステムの構築を心がけています。
 
-<div align="center">
-
-[![GitHub Profile](https://img.shields.io/badge/GitHub-argondev22-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/argondev22)
-
-</div>
-
-**詳しいプロフィールは[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
+**詳細なプロフィールは[GitHubプロフィール](https://github.com/argondev22)をご覧ください**
 
 ## 🎓 Education
 
